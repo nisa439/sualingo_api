@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  subject: MyString
+  video_url: MyString
+  report: MyText
+  analysis: MyText
+  course: one
+
+two:
+  subject: MyString
+  video_url: MyString
+  report: MyText
+  analysis: MyText
+  course: two
